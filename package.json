@@ -1,0 +1,54 @@
+{
+  "name": "create-nextjs-app-cli",
+  "version": "1.0.1",
+  "description": "Custom Next.js 15 + Tailwind + shadcn/ui + Sonner boilerplate generator",
+  "bin": {
+    "create-my-next-app": "bin/create-my-next-app.js"
+  },
+  "type": "module",
+  "files": [
+    "bin",
+    "template"
+  ],
+  "main": "bin/create-my-next-app.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mubasshir14/create-nextjs-app-cli.git"
+  },
+   "keywords": [
+    "nextjs",
+    "tailwindcss",
+    "boilerplate",
+    "cli",
+    "typescript",
+    "shadcn",
+    "sonner"
+  ],
+  "author": "S M Mubasshir Al Kasshaf <mubasshiralkasshaf22@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/Mubasshir14/create-nextjs-app-cli.git#readme",
+  "dependencies": {
+    "autoprefixer": "^10.4.21",
+    "chalk": "^5.3.0",
+    "class-variance-authority": "^0.7.1",
+    "execa": "^8.0.1",
+    "fs-extra": "^11.2.0",
+    "inquirer": "^9.2.8",
+    "lucide-react": "^0.536.0",
+    "next": "^15.4.5",
+    "postcss": "^8.5.6",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "sonner": "^2.0.7",
+    "tailwindcss": "^4.1.11"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.11",
+    "@types/node": "^24.2.0",
+    "@types/react": "^19.1.9",
+    "@types/react-dom": "^19.1.7",
+    "eslint": "^9.32.0",
+    "eslint-config-next": "^15.4.5",
+    "typescript": "^5.9.2"
+  }
+}
