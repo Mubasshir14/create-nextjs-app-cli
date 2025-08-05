@@ -1,6 +1,6 @@
 {
   "name": "create-nextjs-app-cli",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Custom Next.js 15 + Tailwind + shadcn/ui + Sonner boilerplate generator",
   "bin": {
     "create-my-next-app": "bin/create-my-next-app.js"
@@ -15,7 +15,7 @@
     "type": "git",
     "url": "https://github.com/Mubasshir14/create-nextjs-app-cli.git"
   },
-   "keywords": [
+  "keywords": [
     "nextjs",
     "tailwindcss",
     "boilerplate",
